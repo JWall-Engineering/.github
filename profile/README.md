@@ -10,12 +10,12 @@ Jaws's first customer.
 
 ### What's here, and what's coming
 
-[`platform`](https://github.com/JWall-Engineering/platform) is the hub that
-takes the platform's configuration over from
-[`Jaws-Platform/jaws`](https://github.com/Jaws-Platform/jaws). Until the
-takeover, `jaws` holds and applies it. `platform` also holds JWall
-Engineering's own image of Jaws and the workflows its projects call, and
-JWall Engineering chooses the Jaws release it runs.
+[`platform`](https://github.com/JWall-Engineering/platform) is the hub. It
+holds and applies the platform's configuration, which
+[`Jaws-Platform/jaws`](https://github.com/Jaws-Platform/jaws) held until the
+takeover. It also holds JWall Engineering's own image of Jaws and the
+workflows its projects call, and JWall Engineering chooses the Jaws release it
+runs.
 
 ### Repositories
 
