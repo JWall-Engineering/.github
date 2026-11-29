@@ -6,9 +6,12 @@ project lives in its own GitHub organization, and all of them run on AWS on
 research workloads and Databricks workspaces, each with the same governance,
 tagging, cost allocation and least-privilege CI roles. The monitoring and
 cost reporting at [grafana.jwall.engineering](https://grafana.jwall.engineering)
-watch all of them, and [jwall.engineering](https://jwall.engineering/#projects)
-shows them all. JWall Engineering is Jaws's first customer, and
+watch all of them. JWall Engineering is Jaws's first customer, and
 [`platform`](https://github.com/JWall-Engineering/platform) is its hub.
+
+**Start at [jwall.engineering](https://jwall.engineering)**: every project
+with its story and its stack, the blog, and the experience of the engineer
+who builds them.
 
 ### Projects
 
