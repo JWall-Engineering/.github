@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/JWall-Engineering/.github/compare/v0.2.0...v0.3.0) (2026-11-29)
+
+
+### Features
+
+* **profile:** list the projects and the archived ones ([#8](https://github.com/JWall-Engineering/.github/issues/8)) ([9902ccc](https://github.com/JWall-Engineering/.github/commit/9902ccc11c2b8bef0fbd67aad0c837ac0c2ec99d))
+
 ## [0.2.0](https://github.com/JWall-Engineering/.github/compare/v0.1.0...v0.2.0) (2026-11-29)
 
 
