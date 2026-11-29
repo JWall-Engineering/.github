@@ -1,21 +1,36 @@
 [![JWall Engineering](https://raw.githubusercontent.com/JWall-Engineering/jwall-engineering-branding/main/assets/banner/jwall-engineering-readme-banner.png)](https://github.com/JWall-Engineering)
 
-**JWall Engineering runs the infrastructure for its projects on AWS**: static
-sites, Lichess bots, research workloads and Databricks workspaces. Each one
-gets the same governance, tagging, cost allocation and least-privilege CI
-roles, and the monitoring and cost reporting at
-[grafana.jwall.engineering](https://grafana.jwall.engineering) watch all of
-them. It is built with [Jaws](https://github.com/Jaws-Platform/jaws), as
-Jaws's first customer.
+**JWall Engineering is the parent organization for its projects.** Each
+project lives in its own GitHub organization, and all of them run on AWS on
+[Jaws](https://github.com/Jaws-Platform): static sites, Lichess bots,
+research workloads and Databricks workspaces, each with the same governance,
+tagging, cost allocation and least-privilege CI roles. The monitoring and
+cost reporting at [grafana.jwall.engineering](https://grafana.jwall.engineering)
+watch all of them. JWall Engineering is Jaws's first customer, and
+[`platform`](https://github.com/JWall-Engineering/platform) is its hub.
 
-### What's here, and what's coming
+**Start at [jwall.engineering](https://jwall.engineering)**: every project
+with its story and its stack, the blog, and the experience of the engineer
+who builds them.
 
-[`platform`](https://github.com/JWall-Engineering/platform) is the hub. It
-holds and applies the platform's configuration, which
-[`Jaws-Platform/jaws`](https://github.com/Jaws-Platform/jaws) held until the
-takeover. It also holds JWall Engineering's own image of Jaws and the
-workflows its projects call, and JWall Engineering chooses the Jaws release it
-runs.
+### Projects
+
+| Project | What it is |
+|---|---|
+| [**Jaws**](https://github.com/Jaws-Platform) | One platform for every project on AWS: a CLI, reusable workflows and Terraform modules. Everything below runs on it |
+| [**Braveheart**](https://github.com/Braveheart-Chess) | A UCI chess engine in Rust, with an NNUE trained on its own self-play and a Lichess bot |
+| [**Pi**](https://github.com/Pi-Mathematical-Reasoning) | Mathematical reasoning: a small open-weight model trained deeply in mathematics, with every proof checked by Lean 4 |
+| [**CS Survival Guide**](https://survival-guide.jwall.engineering/) | A field guide to computer science fundamentals, and the [CS Survival Kit](https://github.com/jwallace145/cs-survival-kit), its hand-written data structures and algorithms in Python |
+
+<details>
+<summary><b>Archived projects (1)</b></summary>
+<br>
+
+| Project | What it was |
+|---|---|
+| [**Prog Strength**](https://github.com/Prog-Strength) | An AI strength coach that knew your training history. Retired in November 2026; the code is archived and the data is in [cold storage](https://github.com/Prog-Strength/prog-strength-archive) |
+
+</details>
 
 ### Repositories
 
@@ -23,6 +38,12 @@ runs.
 |---|---|
 | [`platform`](https://github.com/JWall-Engineering/platform) | JWall Engineering's platform: its configuration and datasets, its image of Jaws, the workflows its projects call, and the owner's folders |
 | [`jwall-engineering-branding`](https://github.com/JWall-Engineering/jwall-engineering-branding) | The wordmark and the JW monogram, the logo, the avatar, the README banner, the social preview, the favicons and the README header standard |
+
+`platform` holds and applies the platform's configuration, which
+[`Jaws-Platform/jaws`](https://github.com/Jaws-Platform/jaws) held until the
+takeover. It also holds JWall Engineering's own image of Jaws and the
+workflows its projects call, and JWall Engineering chooses the Jaws release it
+runs.
 
 ### GitHub Apps
 
