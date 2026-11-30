@@ -1,6 +1,7 @@
 [![JWall Engineering](https://raw.githubusercontent.com/JWall-Engineering/jwall-engineering-branding/main/assets/banner/jwall-engineering-readme-banner.png)](https://github.com/JWall-Engineering)
 
-**JWall Engineering is the parent organization for its projects.** Each
+**JWall Engineering LLC, a Colorado company, is the parent organization for
+its projects.** Each
 project lives in its own GitHub organization, and all of them run on AWS on
 [Jaws](https://github.com/Jaws-Platform): static sites, Lichess bots,
 research workloads and Databricks workspaces, each with the same governance,
@@ -58,4 +59,4 @@ runs.
 
 One-line Conventional Commits, every change through a pull request, squash or
 rebase merges only, and a release cut by merging the Release Please pull
-request. Everything is MIT licensed.
+request. Everything is MIT licensed, copyright JWall Engineering LLC.
