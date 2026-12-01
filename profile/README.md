@@ -38,7 +38,7 @@ who builds them.
 | Repository | What it is |
 |---|---|
 | [`platform`](https://github.com/JWall-Engineering/platform) | JWall Engineering's platform: its configuration and datasets, its image of Jaws, the workflows its projects call, and the owner's folders |
-| [`jwall-engineering-branding`](https://github.com/JWall-Engineering/jwall-engineering-branding) | The wordmark and the JW monogram, the logo, the avatar, the README banner, the social preview, the favicons and the README header standard |
+| [`jwall-engineering-branding`](https://github.com/JWall-Engineering/jwall-engineering-branding) | The mosaic mark and the logo, the avatar, the README banner, the social preview, the favicons, the email signatures and the README header standard |
 
 `platform` holds and applies the platform's configuration, which
 [`Jaws-Platform/jaws`](https://github.com/Jaws-Platform/jaws) held until the
