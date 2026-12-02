@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/JWall-Engineering/.github/compare/v0.4.0...v0.5.0) (2026-12-02)
+
+
+### Features
+
+* **profile:** list jaws first, drop cs survival guide and archive walter ([#17](https://github.com/JWall-Engineering/.github/issues/17)) ([7a8a38c](https://github.com/JWall-Engineering/.github/commit/7a8a38cf4f44add71f0d725e8a52bdf9efc73103))
+
 ## [0.4.0](https://github.com/JWall-Engineering/.github/compare/v0.3.0...v0.4.0) (2026-12-02)
 
 
