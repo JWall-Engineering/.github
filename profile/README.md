@@ -134,26 +134,3 @@ reproducibility, observability, and operational excellence.
 </table>
 
 </details>
-
-## Repositories
-
-| Repository | What it is |
-|---|---|
-| [`platform`](https://github.com/JWall-Engineering/platform) | JWall Engineering's platform: its configuration and datasets, its image of JAWS, and the workflows its projects call |
-| [`site`](https://github.com/JWall-Engineering/site) | [jwall.engineering](https://jwall.engineering): the projects, their stories and stacks, the blog and the experience behind them. Astro, deployed on JAWS |
-| [`ai-automation`](https://github.com/JWall-Engineering/ai-automation) | Label-driven Claude Code Cloud tasks for JWall Engineering's organizations: the instructions, the onboarding scripts and the runbook |
-| [`repository-template`](https://github.com/JWall-Engineering/repository-template) | The standard every project starts from: how its GitHub organization is set up, how each repository works, and a working copy of every file those rules call for |
-| [`jwall-engineering-branding`](https://github.com/JWall-Engineering/jwall-engineering-branding) | The mosaic mark and the logo, the avatar, the README banner, the social preview, the favicons, the email signatures and the README header standard |
-| [`.github`](https://github.com/JWall-Engineering/.github) | This organization profile and the default community health files for every repository |
-
-`platform` holds and applies the platform's configuration, which
-[`Jaws-Platform/jaws`](https://github.com/Jaws-Platform/jaws) held until the
-takeover. It also holds JWall Engineering's own image of JAWS and the
-workflows its projects call, and JWall Engineering chooses the JAWS release it
-runs.
-
-### How every repository works
-
-One-line Conventional Commits, every change through a pull request, squash or
-rebase merges only, and a release cut by merging the Release Please pull
-request. Everything is MIT licensed, copyright JWall Engineering LLC.
