@@ -3,8 +3,9 @@
 `JWall-Engineering/.github` holds the organization profile,
 `profile/README.md`, shown at https://github.com/JWall-Engineering, and the
 default community health files for the organization's repositories that have
-none of their own. It lists every repository and every GitHub App in the
-organization; update it whenever one is added or retired. It has no build
+none of their own. The profile lists every public repository in the
+organization, and [README.md](README.md) lists every GitHub App; update them
+whenever one is added or retired. It has no build
 step and deploys nothing. Coding agents should read [AGENTS.md](AGENTS.md).
 
 ## Local development setup

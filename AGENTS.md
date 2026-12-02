@@ -28,8 +28,9 @@ the full standard is the
   authored by `jwall-engineering-releases[bot]`, the organization's own app.
   Do not create tags or releases by hand, and do not edit `CHANGELOG.md`,
   `version.txt` or `.release-please-manifest.json`.
-- **Every repository and GitHub App in the organization is listed in
-  `profile/README.md`.** Update it in the same pull request, or as soon as
+- **Every public repository in the organization is listed in
+  `profile/README.md`, and every GitHub App in [README.md](README.md),
+  never on the profile.** Update them in the same pull request, or as soon as
   one is added or retired. The organization's brand lives in the
   `jwall-engineering-branding` repository; link to its files, never copy them.
 - **There is no build.** This repository holds the organization profile and
