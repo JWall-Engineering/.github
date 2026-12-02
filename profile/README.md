@@ -23,11 +23,11 @@ release automated.
 
 <table>
   <tr>
-    <td width="120" align="center">
+    <td width="140" align="center">
       <a href="https://github.com/Jaws-Platform">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jaws-Platform/jaws-branding/main/assets/avatar/jaws-avatar.png">
-          <img src="https://raw.githubusercontent.com/Jaws-Platform/jaws-branding/main/assets/logo/jaws-logo.png" width="88" alt="JAWS logo">
+          <img src="https://raw.githubusercontent.com/Jaws-Platform/jaws-branding/main/assets/logo/jaws-logo.png" width="120" alt="JAWS logo">
         </picture>
       </a>
     </td>
@@ -44,11 +44,11 @@ release automated.
     </td>
   </tr>
   <tr>
-    <td width="120" align="center">
+    <td width="140" align="center">
       <a href="https://github.com/Braveheart-Chess">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Braveheart-Chess/braveheart-branding/main/avatar.png">
-          <img src="https://raw.githubusercontent.com/Braveheart-Chess/braveheart-branding/main/logo.png" width="88" alt="Braveheart logo">
+          <img src="https://raw.githubusercontent.com/Braveheart-Chess/braveheart-branding/main/logo.png" width="128" alt="Braveheart logo">
         </picture>
       </a>
     </td>
@@ -64,7 +64,7 @@ release automated.
     </td>
   </tr>
   <tr>
-    <td width="120" align="center">
+    <td width="140" align="center">
       <a href="https://github.com/Pi-Mathematical-Reasoning">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pi-Mathematical-Reasoning/pi-branding/main/assets/avatar/pi-avatar.png">
