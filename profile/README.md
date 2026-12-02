@@ -146,15 +146,6 @@ takeover. It also holds JWall Engineering's own image of JAWS and the
 workflows its projects call, and JWall Engineering chooses the JAWS release it
 runs.
 
-### GitHub Apps
-
-| GitHub App | What it does |
-|---|---|
-| [`jwall-engineering-releases`](https://github.com/apps/jwall-engineering-releases) | Opens the Release Please pull requests, so CI runs on them |
-| [`jwall-engineering-comments`](https://github.com/apps/jwall-engineering-comments) | Posts the platform's plan and preview comments |
-| [`jwall-engineering-upgrades`](https://github.com/apps/jwall-engineering-upgrades) | Opens the pull request that upgrades the platform's JAWS release |
-| [`jwall-engineering-deployments`](https://github.com/apps/jwall-engineering-deployments) | Moves the platform's `live` branch to each release, and back on a rollback |
-
 ### How every repository works
 
 One-line Conventional Commits, every change through a pull request, squash or
