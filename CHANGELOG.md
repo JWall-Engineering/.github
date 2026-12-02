@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.0](https://github.com/JWall-Engineering/.github/compare/v0.7.0...v0.8.0) (2026-12-02)
+
+
+### Features
+
+* **profile:** drop the repositories table and conventions section ([#27](https://github.com/JWall-Engineering/.github/issues/27)) ([187152a](https://github.com/JWall-Engineering/.github/commit/187152a73ca12d2013970daf99b90d052d54ed5e))
+
 ## [0.7.0](https://github.com/JWall-Engineering/.github/compare/v0.6.2...v0.7.0) (2026-12-02)
 
 
