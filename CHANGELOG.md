@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.0](https://github.com/JWall-Engineering/.github/compare/v0.3.0...v0.4.0) (2026-12-02)
+
+
+### ⚠ BREAKING CHANGES
+
+* **profile:** present jwall engineering as a consulting company and feature jaws ([#15](https://github.com/JWall-Engineering/.github/issues/15))
+
+### Features
+
+* **profile:** present jwall engineering as a consulting company and feature jaws ([#15](https://github.com/JWall-Engineering/.github/issues/15)) ([7cc0178](https://github.com/JWall-Engineering/.github/commit/7cc01785356ecf8fb0705e229036a84caf05bf42))
+
 ## [0.3.0](https://github.com/JWall-Engineering/.github/compare/v0.2.0...v0.3.0) (2026-11-29)
 
 
