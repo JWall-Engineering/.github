@@ -8,34 +8,33 @@
   <a href="https://github.com/jwallace145">@jwallace145</a>
 </p>
 
-**JWall Engineering LLC**, a Colorado company, designs, builds and runs custom software, and
-consults on the engineering behind it: cloud platforms, backend services,
+**JWall Engineering LLC**, a Colorado company, designs, builds and runs
+custom software, and consults on the engineering behind it: cloud platforms, backend services,
 data pipelines and machine learning, from the first design to production.
 It is led by [Jimmy Wallace](https://github.com/jwallace145), who has built
 cloud platforms and backend services at AWS, Capital One and Charter
 Communications.
 
-The projects below are JWall Engineering's own. Each lives in its own GitHub
-organization and is built and run to the same standard as client work: every
-change reviewed and tested, every release automated, and all of it deployed on
-JAWS.
+The projects below are JWall Engineering's own. Each is built and run to the
+same standard as client work: every change reviewed and tested, and every
+release automated.
 
-## Featured: JAWS
+## Projects
 
 <table>
   <tr>
-    <td width="160" align="center">
+    <td width="120" align="center">
       <a href="https://github.com/Jaws-Platform">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jaws-Platform/jaws-branding/main/assets/avatar/jaws-avatar.png">
-          <img src="https://raw.githubusercontent.com/Jaws-Platform/jaws-branding/main/assets/logo/jaws-logo.png" width="128" alt="JAWS logo">
+          <img src="https://raw.githubusercontent.com/Jaws-Platform/jaws-branding/main/assets/logo/jaws-logo.png" width="88" alt="JAWS logo">
         </picture>
       </a>
     </td>
     <td>
       <b><a href="https://github.com/Jaws-Platform">JAWS</a></b> — a managed cloud infrastructure platform
       <br><br>
-      Each project declares what it needs in one YAML file, and JAWS turns it into Terraform, scoped CI roles, previews and releases, with the same governance, tagging and cost allocation everywhere and no Terraform in the project's own repository. Static sites, Lichess bots, research workloads and Databricks workspaces all run on it today, across AWS and Databricks.
+      Each project declares what it needs in one YAML file, and JAWS turns it into Terraform, scoped CI roles, previews and releases, with no Terraform in the project's own repository. Static sites, Lichess bots, research workloads and Databricks workspaces all run on it, and so does JWall Engineering's own <a href="https://github.com/JWall-Engineering/platform">platform</a>.
       <br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white" alt="Terraform">
@@ -44,17 +43,6 @@ JAWS.
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
     </td>
   </tr>
-</table>
-
-JWall Engineering is JAWS's first customer:
-[`platform`](https://github.com/JWall-Engineering/platform) runs all of its
-infrastructure on JAWS, and the monitoring and cost reporting at
-[grafana.jwall.engineering](https://grafana.jwall.engineering) watch every
-project.
-
-## Projects
-
-<table>
   <tr>
     <td width="120" align="center">
       <a href="https://github.com/Braveheart-Chess">
@@ -95,38 +83,46 @@ project.
       <img src="https://img.shields.io/badge/AWS-FF9900" alt="AWS">
     </td>
   </tr>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://survival-guide.jwall.engineering/">
-        <img src="https://survival-guide.jwall.engineering/assets/images/favicon.png" width="48" alt="CS Survival Guide logo">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://survival-guide.jwall.engineering/">CS Survival Guide</a></b> — computer science fundamentals
-      <br><br>
-      A field guide to the fundamentals, and the <a href="https://github.com/jwallace145/cs-survival-kit">CS Survival Kit</a>: its data structures and algorithms, written by hand in Python.
-      <br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/AWS-FF9900" alt="AWS">
-    </td>
-  </tr>
 </table>
 
 <details>
-<summary><b>Archived projects (1)</b></summary>
+<summary><b>Archived projects (2)</b></summary>
 <br>
 
 <table>
   <tr>
-    <td width="120" align="center">
+    <td width="160" align="center">
       <a href="https://github.com/Prog-Strength">
-        <img src="https://avatars.githubusercontent.com/u/283382515?s=176" width="88" alt="Prog Strength logo">
+        <img src="https://jwall.engineering/projects/prog-strength-thumbnail.png" width="144" alt="Prog Strength">
       </a>
     </td>
     <td>
-      <b><a href="https://github.com/Prog-Strength">Prog Strength</a></b> — an AI strength coach
+      <b><a href="https://github.com/Prog-Strength">Prog Strength</a></b> — an AI strength coach · May 2026 to November 2026
       <br><br>
-      An AI strength coach that knew your training history. Retired in November 2026; the code is archived and the data is in <a href="https://github.com/Prog-Strength/prog-strength-archive">cold storage</a>.
+      An AI-native fitness platform (web and an iOS beta) where a conversational AI coach was the main interface: log lifts, track macros, and get strength, nutrition and running coaching by text, voice or meal photo. An MCP server was the boundary between the model and the Go API, exposing 20+ typed tools regression-tested by a 77-case eval harness in CI. Retired on purpose to cut hosting costs; the code is archived and the data is in <a href="https://github.com/Prog-Strength/prog-strength-archive">cold storage</a>.
+      <br><br>
+      <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go">
+      <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/MCP-6E7781" alt="MCP">
+      <img src="https://img.shields.io/badge/AWS-FF9900" alt="AWS">
+    </td>
+  </tr>
+  <tr>
+    <td width="160" align="center">
+      <a href="https://github.com/jwallace145/walter-backend">
+        <img src="https://jwall.engineering/projects/walter-thumbnail.png" width="144" alt="Walter">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://github.com/jwallace145/walter-backend">Walter</a></b> — an AI personal finance platform · July 2024 to October 2025
+      <br><br>
+      Link bank, credit and investment accounts through Plaid, track net worth and cash flow on one dashboard, and let a machine-learning pipeline categorize every transaction. A serverless Python API on AWS Lambda, deployed on every merge and watched by Datadog monitors and canaries, behind a Next.js frontend whose server-side proxy keeps tokens out of the browser. The <a href="https://github.com/jwallace145/walter-backend">backend</a> and <a href="https://github.com/jwallace145/walter-frontend-v2">frontend</a> are archived.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?logo=awslambda&logoColor=white" alt="AWS Lambda">
+      <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/Plaid-6E7781" alt="Plaid">
+      <img src="https://img.shields.io/badge/Datadog-632CA6?logo=datadog&logoColor=white" alt="Datadog">
     </td>
   </tr>
 </table>
