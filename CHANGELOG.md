@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/JWall-Engineering/.github/compare/v0.6.2...v0.7.0) (2026-12-02)
+
+
+### Features
+
+* **profile:** rewrite the introduction with a list of services ([#25](https://github.com/JWall-Engineering/.github/issues/25)) ([4cc0997](https://github.com/JWall-Engineering/.github/commit/4cc099798ba994fb05def0172482e2b5bc2c60c4))
+
 ## [0.6.2](https://github.com/JWall-Engineering/.github/compare/v0.6.1...v0.6.2) (2026-12-02)
 
 
