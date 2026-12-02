@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/JWall-Engineering/.github/compare/v0.6.0...v0.6.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **profile:** show the jaws and braveheart logos larger ([#21](https://github.com/JWall-Engineering/.github/issues/21)) ([ab11bfa](https://github.com/JWall-Engineering/.github/commit/ab11bfa07bdff595a8498f36fb1b2f719e92477a))
+
 ## [0.6.0](https://github.com/JWall-Engineering/.github/compare/v0.5.0...v0.6.0) (2026-12-02)
 
 
