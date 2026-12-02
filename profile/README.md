@@ -8,28 +8,25 @@
   <a href="https://github.com/jwallace145">@jwallace145</a>
 </p>
 
-**JWall Engineering LLC**, a Colorado company, designs, builds and runs
-custom software, and consults on the engineering behind it. The work centers on:
+JWall Engineering LLC is an independent software development and engineering
+consulting company based in Colorado. We specialize in building reliable,
+scalable, and cost-efficient software.
 
-- **Cloud platforms** on AWS or a client's own cloud, built to cost only what
-  they need
-- **Infrastructure for AI**: the platforms, compute and pipelines behind
-  training, serving and agentic workloads
-- **Backend services and data pipelines** that hold up at scale when a
-  project calls for it
-- **Monitoring and telemetry** from day one, so every system shows how it
-  behaves and what it costs
-- **Zero to one**: taking a product from its first design to production
+**What We Do**
 
-It is led by [Jimmy Wallace](https://github.com/jwallace145), a tech lead with
-seven years of experience building backend services and cloud platforms at
-Amazon Web Services, Capital One and Charter Communications.
+- Custom Software Development
+- Software Architecture & Consulting
+- Cloud & Platform Engineering
+- Distributed Systems & Data Engineering
+- AI & Machine Learning Infrastructure
 
-The projects below are JWall Engineering's own, held to the same standard as
-client work: automated delivery pipelines from commit to release, monitoring
-and alerting against defined service levels, and as much of the work automated
-as it can be. Coding agents are part of that work, and their changes pass the
-same review and checks as anyone else's.
+Led by [Jimmy Wallace](https://github.com/jwallace145), a senior software
+engineer with seven years of experience across Amazon Web Services, Capital
+One, and Charter Communications, we bring enterprise engineering experience to
+projects of all sizes.
+
+Our open-source products embody our engineering principles: automation,
+reproducibility, observability, and operational excellence.
 
 ## Projects
 
