@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/JWall-Engineering/.github/compare/v0.5.0...v0.6.0) (2026-12-02)
+
+
+### Features
+
+* **profile:** move the github apps from the profile to the repository readme ([#19](https://github.com/JWall-Engineering/.github/issues/19)) ([89de1d1](https://github.com/JWall-Engineering/.github/commit/89de1d1661c33def3ebf23a3f8b6cc65c24e0453))
+
 ## [0.5.0](https://github.com/JWall-Engineering/.github/compare/v0.4.0...v0.5.0) (2026-12-02)
 
 
