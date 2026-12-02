@@ -46,10 +46,7 @@ release automated.
   <tr>
     <td width="140" align="center">
       <a href="https://github.com/Braveheart-Chess">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Braveheart-Chess/braveheart-branding/main/avatar.png">
-          <img src="https://raw.githubusercontent.com/Braveheart-Chess/braveheart-branding/main/logo.png" width="128" alt="Braveheart logo">
-        </picture>
+        <img src="https://avatars.githubusercontent.com/u/356866252?s=256" width="128" alt="Braveheart logo">
       </a>
     </td>
     <td>
