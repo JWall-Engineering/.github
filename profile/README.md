@@ -8,16 +8,25 @@
   <a href="https://github.com/jwallace145">@jwallace145</a>
 </p>
 
-**JWall Engineering LLC**, a Colorado company, designs, builds and runs
-custom software, and consults on the engineering behind it: cloud platforms, backend services,
-data pipelines and machine learning, from the first design to production.
-It is led by [Jimmy Wallace](https://github.com/jwallace145), who has built
-cloud platforms and backend services at AWS, Capital One and Charter
-Communications.
+JWall Engineering LLC is an independent software development and engineering
+consulting company based in Colorado. We specialize in building reliable,
+scalable, and cost-efficient software.
 
-The projects below are JWall Engineering's own. Each is built and run to the
-same standard as client work: every change reviewed and tested, and every
-release automated.
+**What We Do**
+
+- Custom Software Development
+- Software Architecture & Consulting
+- Cloud & Platform Engineering
+- Distributed Systems & Data Engineering
+- AI & Machine Learning Infrastructure
+
+Led by [Jimmy Wallace](https://github.com/jwallace145), a senior software
+engineer with seven years of experience across Amazon Web Services, Capital
+One, and Charter Communications, we bring enterprise engineering experience to
+projects of all sizes.
+
+Our open-source products embody our engineering principles: automation,
+reproducibility, observability, and operational excellence.
 
 ## Projects
 
