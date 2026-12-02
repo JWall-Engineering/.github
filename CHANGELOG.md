@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/JWall-Engineering/.github/compare/v0.6.1...v0.6.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **profile:** show the braveheart logo cropped to its artwork ([#23](https://github.com/JWall-Engineering/.github/issues/23)) ([1287901](https://github.com/JWall-Engineering/.github/commit/128790136de56d21f17a41d81448771e50305b12))
+
 ## [0.6.1](https://github.com/JWall-Engineering/.github/compare/v0.6.0...v0.6.1) (2026-12-02)
 
 
